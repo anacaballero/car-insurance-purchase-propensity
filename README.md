@@ -2,7 +2,7 @@
 
 An insurer wants to offer vehicle insurance to its existing health insurance customers by phone. Calling everyone is expensive and most customers are not interested. This project ranks customers by their probability of being interested and decides how many of them it is worth calling.
 
-*Based on a data science case assignment from Folksam (2022), rebuilt from scratch. The dataset is not Folksam customer data.*
+*Based on a data science case assignment from Folksam (2022)*
 
 **Notebook:** [`folksam_vehicle_insurance_cross_sell.ipynb`](folksam_vehicle_insurance_cross_sell.ipynb)
 
